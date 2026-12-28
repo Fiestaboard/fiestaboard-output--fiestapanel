@@ -2,7 +2,7 @@
   "id": "fiestapanel",
   "name": "FiestaPanel",
   "version": "1.1.0",
-  "fiestaboard_version": ">=11.0.0",
+  "fiestaboard_version": ">=10.4.0",
   "description": "Any TV or browser: a full-screen board FiestaBoard draws itself.",
   "author": "FiestaBoard",
   "icon": "monitor",

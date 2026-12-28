@@ -27,6 +27,14 @@
           "black",
           "white"
         ]
+      },
+      "tileColors": {
+        "board_color": {
+          "white": {
+            "69": "#1a1a1a",
+            "70": "#ffffff"
+          }
+        }
       }
     }
   },
